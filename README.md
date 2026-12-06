@@ -35,11 +35,13 @@ Technologies I have worked with through coursework and projects:
 
 | Project | What it demonstrates |
 | --- | --- |
-| [Loan Management System](https://github.com/benjamanonni/sistema_Prestamo_Spring) | Java domain modeling and relational persistence with Spring Boot, JPA and MySQL. The README traces the earlier in-memory and JDBC versions. |
-| [Inventory Management System](https://github.com/benjamanonni/Sistema-Inventario) | Angular client connected to a Spring Boot REST backend with MySQL. |
+| [Loan Management System](https://github.com/benjamanonni/sistema_Prestamo_Spring) | Java domain modeling and relational persistence with Spring Boot, JPA and MySQL. A learning project with service-layer business rules; integration validation is pending. |
+| [Inventory Management System](https://github.com/benjamanonni/Sistema-Inventario) | Angular and Spring Boot CRUD implementation with MySQL, input validation and initial service tests. End-to-end execution is pending. |
 | [AgroDSS](https://github.com/benjamanonni/AgroDss) | React and FastAPI application comparing crop rotation scenarios in San Luis using historical NASA POWER weather data. |
-| [TypeScript Task Manager](https://github.com/benjamanonni/gestor-de-tareas-con-persistencia-typescript) | Command-line task-management application with JSON persistence. |
+| [TypeScript Task Manager](https://github.com/benjamanonni/gestor-de-tareas-con-persistencia-typescript) | Command-line task manager with JSON persistence, a pinned TypeScript compiler and initial regression tests. Clean-environment test execution is pending. |
 | [Agent Skills](https://github.com/benjamanonni/Agent-skill) | Versioned library of agent instructions and evaluation scenarios for digital design. Behavioral evaluation is pending. |
+
+Recent maintenance of the inventory, loan and task-management repositories was AI-assisted. The repositories document their current limitations; implementation and test results are distinguished.
 
 ## Currently learning
 
