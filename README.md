@@ -1,16 +1,42 @@
-## Hi there 👋
+# Benjamín Manonni
 
-<!--
-**benjamanonni/BenjaManonni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Benjamín Manonni — Systems Engineering Student](assets/banner.svg)
 
-Here are some ideas to get you started:
+I'm a Systems Engineering student at Universidad Nacional de Villa Mercedes (UNViMe), Argentina, with a focus on full-stack development and software engineering. I'm interested in building practical systems, understanding architectural trade-offs, and connecting software with real business needs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Applied experience
+
+I have worked on web solutions for real clients, contributing to requirements discovery, prototyping, technology selection, AI-assisted development, testing and deployment.
+
+- [Huantay Wines](https://www.huantaywines.com/) — Client website.
+- [Kalitko](https://kalitkoyerbas.com.ar/) — Client website.
+
+### GEPI Software
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/gepi-logo-dark.svg">
+  <img src="assets/gepi-logo.svg" alt="GEPI Software" width="160">
+</picture>
+
+Part of the GEPI Software founding team, with an interest in practical software solutions and process automation.
+
+## Technical background
+
+Technologies I have worked with through coursework and projects:
+
+| Area | Technologies |
+| --- | --- |
+| Backend | Java, Spring Boot, Express |
+| Frontend | JavaScript, TypeScript, React, Angular |
+| Data | SQL, MySQL |
+| Development | Git, REST APIs |
+
+## Currently learning
+
+- Cloud engineering and infrastructure fundamentals.
+- Software architecture and system design.
+- Process automation and responsible AI-assisted development.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/benjam%C3%ADn-manonni-277913316/) · Argentina
