@@ -28,15 +28,18 @@ Technologies I have worked with through coursework and projects:
 | --- | --- |
 | Backend | Java, Spring Boot, Express |
 | Frontend | JavaScript, TypeScript, React, Angular |
-| Data | SQL, MySQL |
+| Data | SQL, MySQL, SQLite |
 | Development | Git, REST APIs |
 
 ## Selected work
 
-**[Agent Skills — Creative Design](https://github.com/benjamanonni/Agent-skill)**  
-A versioned library of reusable agent instructions for digital design and software engineering, with references, licensing and evaluation scenarios. Behavioral evaluation is pending.
-
-My client websites are listed in Applied experience above. Additional academic software projects are being reviewed for reproducibility, documentation and security before being featured here.
+| Project | What it demonstrates |
+| --- | --- |
+| [Loan Management System](https://github.com/benjamanonni/sistema_Prestamo_Spring) | Java domain modeling and relational persistence with Spring Boot, JPA and MySQL. The README traces the earlier in-memory and JDBC versions. |
+| [Inventory Management System](https://github.com/benjamanonni/Sistema-Inventario) | Angular client connected to a Spring Boot REST backend with MySQL. |
+| [AgroDSS](https://github.com/benjamanonni/AgroDss) | React and FastAPI application comparing crop rotation scenarios in San Luis using historical NASA POWER weather data. |
+| [TypeScript Task Manager](https://github.com/benjamanonni/gestor-de-tareas-con-persistencia-typescript) | Command-line task-management application with JSON persistence. |
+| [Agent Skills](https://github.com/benjamanonni/Agent-skill) | Versioned library of agent instructions and evaluation scenarios for digital design. Behavioral evaluation is pending. |
 
 ## Currently learning
 
