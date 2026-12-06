@@ -31,6 +31,13 @@ Technologies I have worked with through coursework and projects:
 | Data | SQL, MySQL |
 | Development | Git, REST APIs |
 
+## Selected work
+
+**[Agent Skills — Creative Design](https://github.com/benjamanonni/Agent-skill)**  
+A versioned library of reusable agent instructions for digital design and software engineering, with references, licensing and evaluation scenarios. Behavioral evaluation is pending.
+
+My client websites are listed in Applied experience above. Additional academic software projects are being reviewed for reproducibility, documentation and security before being featured here.
+
 ## Currently learning
 
 - Cloud engineering and infrastructure fundamentals.
