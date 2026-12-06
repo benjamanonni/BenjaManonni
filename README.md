@@ -18,7 +18,7 @@ I have worked on web solutions for real clients, contributing to requirements di
   <img src="assets/gepi-logo.svg" alt="GEPI Software" width="160">
 </picture>
 
-Part of the GEPI Software founding team, with an interest in practical software solutions and process automation.
+
 
 ## Technical background
 
