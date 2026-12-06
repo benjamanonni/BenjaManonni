@@ -35,10 +35,10 @@ Technologies I have worked with through coursework and projects:
 
 | Project | What it demonstrates |
 | --- | --- |
-| [Loan Management System](https://github.com/benjamanonni/sistema_Prestamo_Spring) | Java domain modeling and relational persistence with Spring Boot, JPA and MySQL. A learning project with service-layer business rules; integration validation is pending. |
-| [Inventory Management System](https://github.com/benjamanonni/Sistema-Inventario) | Angular and Spring Boot CRUD implementation with MySQL, input validation and initial service tests. End-to-end execution is pending. |
+| [Loan Management System](https://github.com/benjamanonni/sistema_Prestamo_Spring) | Java domain modeling and relational persistence with Spring Boot, JPA and MySQL. A learning project with service-layer business rules; [Maven build verified](https://github.com/benjamanonni/sistema_Prestamo_Spring/actions/runs/47595342793). Integration validation pending. |
+| [Inventory Management System](https://github.com/benjamanonni/Sistema-Inventario) | Angular and Spring Boot CRUD implementation with MySQL, input validation and [three passing service tests and frontend build](https://github.com/benjamanonni/Sistema-Inventario/actions/runs/47595339386). End-to-end execution pending. |
 | [AgroDSS](https://github.com/benjamanonni/AgroDss) | React and FastAPI application comparing crop rotation scenarios in San Luis using historical NASA POWER weather data. |
-| [TypeScript Task Manager](https://github.com/benjamanonni/gestor-de-tareas-con-persistencia-typescript) | Command-line task manager with JSON persistence, a pinned TypeScript compiler and initial regression tests. Clean-environment test execution is pending. |
+| [TypeScript Task Manager](https://github.com/benjamanonni/gestor-de-tareas-con-persistencia-typescript) | Command-line task manager with JSON persistence, a pinned TypeScript compiler and [three passing regression tests](https://github.com/benjamanonni/gestor-de-tareas-con-persistencia-typescript/actions/runs/47595334675). |
 | [Agent Skills](https://github.com/benjamanonni/Agent-skill) | Versioned library of agent instructions and evaluation scenarios for digital design. Behavioral evaluation is pending. |
 
 Recent maintenance of the inventory, loan and task-management repositories was AI-assisted. The repositories document their current limitations; implementation and test results are distinguished.
